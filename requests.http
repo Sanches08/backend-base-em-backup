@@ -1,0 +1,11 @@
+﻿GET http://localhost:3000/api/leituras?page=1&limit=5
+###
+POST http://localhost:3000/api/leituras
+Content-Type: application/json
+
+{
+  "station_id": "STATION-X",
+  "timestamp": "2026-01-01T12:00:00Z",
+  "temperature_c": 22.5,
+  "humidity_pct": 55
+}

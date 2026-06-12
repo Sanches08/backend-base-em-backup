@@ -1,0 +1,12 @@
+﻿const express = require('express');
+const router = express.Router();
+const LeituraController = require('../controllers/LeituraController');
+
+router.get('/', LeituraController.getAll);
+router.get('/:id', LeituraController.getById);
+router.post('/', LeituraController.create);
+router.put('/:id', LeituraController.update);
+router.delete('/:id', LeituraController.delete);
+router.delete('/', LeituraController.deleteAll);
+
+module.exports = router;
